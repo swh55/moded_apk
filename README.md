@@ -1,9 +1,34 @@
-# moded_apk
+# Epson Smart Panel 5.5.0 — نسخة عربية (Arabic Universal)
 
-Modded Android APKs (Arabic-only builds).
+**EpsonSmartPanel_5.5.0_Arabic_Universal.apk**
 
-## EpsonSmartPanel_5.5.0_Arabic_Universal.apk
+نسخة معدلة من تطبيق Epson Smart Panel (إصدار 5.5.0 / versionCode 5050012) تعرض واجهة التطبيق باللغة العربية **بغض النظر عن لغة نظام أندرويد** — تم دمج الترجمة العربية داخل القيم الافتراضية للموارد وحذف كل ملفات اللغات الأخرى، لذلك يظهر التطبيق بالعربية دائماً.
 
-Epson Smart Panel 5.5.0 - Arabic-only interface that shows Arabic regardless of the Android system language.
+## التحميل
 
-The APK is attached to the Release below (GitHub recommends Releases for files larger than 50 MB).
+يمكن تحميل ملف APK من صفحة الإصدارات (Releases) في هذا المستودع — الرابط المباشر:
+
+`https://github.com/swh55/moded_apk/releases/download/v5.5.0-arabic/EpsonSmartPanel_5.5.0_Arabic_Universal.apk`
+
+## مواصفات الملف
+
+- التطبيق: Epson Smart Panel (com.epson.epsonsmart) — Seiko Epson Corporation
+- الإصدار: 5.5.0 (versionCode 5050012)
+- يدعم: Android 9.0 وما فوق (minSdk 28 / targetSdk 36)
+- المعالجات: arm64-v8a و armeabi-v7a (Universal)
+- الحجم: ~119 MB
+- موقّع بتوقيع جديد (v2 + v3) ليكون قابلاً للتثبيت مباشرة
+
+## طريقة التثبيت
+
+1. إذا كان تطبيق Epson Smart Panel الأصلي مثبتاً لديك، **أزل التثبيت أولاً** (التوقيع مختلف عن التوقيع الأصلي فلا يمكن الترقية فوقه).
+2. فعّل خيار السماح بتثبيت التطبيقات من مصادر غير معروفة لدى متصفح الملفات.
+3. افتح ملف APK وثبّته. التطبيق سيظهر بالعربية مباشرة دون أي إعدادات.
+
+## ملاحظات الترجمة
+
+- الترجمة الرسمية من إبسون (327 سلسلة) + ترجمة آلية موسّعة لأكثر من 1900 سلسلة أخرى = واجهة عربية بالكامل تقريباً.
+- بعض النصوص الطويلة القانونية (بيان الخصوصية الكامل مثلاً) قد تبقى بالإنجليزية.
+- الاسم الظاهر للتطبيق (Epson Smart Panel) أُبقي كما هو لأنه اسم تجاري.
+
+> هذا مستودع لأغراض الأرشفة الشخصية. التطبيق الأصلي وتعاويبه ملك لـ Seiko Epson Corporation.
