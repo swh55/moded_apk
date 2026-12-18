@@ -1,0 +1,6 @@
+P:smali_classes4/net/bat/store/ad/shield/AdShieldManager.smali::x(Ljava/lang/String;)Z
+P:smali_classes4/net/bat/store/ad/listener/AdHolder.smali::j(Lnet/bat/store/ad/listener/AdHolder;)Z
+P:smali_classes4/net/bat/store/ad/HsHelper.smali::u(Ljava/lang/Runnable;)V
+P:smali_classes5/net/bat/store/widget/SplashObserver.smali::a(Lnet/bat/store/repo/impl/SplashAdManager$Response;)V
+M:AndroidManifest.xml::<provider android:authorities="net.bat.s
+M:AndroidManifest.xml::<provider android:authorities="net.bat.s
